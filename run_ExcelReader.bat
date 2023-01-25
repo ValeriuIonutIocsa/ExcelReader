@@ -1,6 +1,6 @@
 @echo off
 
-pushd deploy
+pushd %~dp0\deploy
 ExcelReader.exe ^
 --mode=read ^
 --excel_file_path=D:\\casdev\\td5\\0g\\t3\\999\\io_cnf_newGTM_FrqIn_FrqOut.xlsm ^
