@@ -1,5 +1,4 @@
 ﻿using ExcelReader.Cli;
-using System;
 
 namespace ExcelReader
 {
@@ -9,7 +8,7 @@ namespace ExcelReader
         {
             try
             {
-                CommandLineArguments commandLineArguments = FactoryCommandLineArguments.NewInstance(args);
+                CommandLineArguments? commandLineArguments = FactoryCommandLineArguments.NewInstance(args);
                 if (commandLineArguments != null)
                 {
                     string mode = commandLineArguments.GetMode();

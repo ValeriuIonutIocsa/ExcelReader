@@ -1,18 +1,17 @@
-﻿using System.Collections.Generic;
-
-namespace ExcelReader.Cli
+﻿namespace ExcelReader.Cli
 {
     public class ReadCommandLineArguments
     {
         private string excelFilePathString;
         private HashSet<string> partsToReadHashSet;
-        private string outputXmlFilePathString;      
+        private string outputXmlFilePathString;
 
         public ReadCommandLineArguments(
             string excelFilePathString,
             HashSet<string> partsToReadHashSet,
-            string outputXmlFilePathString)
-        {            
+            string outputXmlFilePathString
+        )
+        {
             this.excelFilePathString = excelFilePathString;
             this.partsToReadHashSet = partsToReadHashSet;
             this.outputXmlFilePathString = outputXmlFilePathString;
@@ -31,6 +30,6 @@ namespace ExcelReader.Cli
         public string GetOutputXmlFilePathString()
         {
             return outputXmlFilePathString;
-        }   
+        }
     }
 }

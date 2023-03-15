@@ -5,10 +5,8 @@
         private string mode;
         private ReadCommandLineArguments readCommandLineArguments;
 
-        public CommandLineArguments(
-            string mode,
-            ReadCommandLineArguments readCommandLineArguments)
-        {            
+        public CommandLineArguments(string mode, ReadCommandLineArguments readCommandLineArguments)
+        {
             this.mode = mode;
             this.readCommandLineArguments = readCommandLineArguments;
         }

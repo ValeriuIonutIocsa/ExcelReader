@@ -10,7 +10,7 @@
             "request": "launch",
             "preLaunchTask": "build",
             // If you have changed target frameworks, make sure to update the program path.
-            "program": "${workspaceFolder}/bin/Debug/netcoreapp3.1/ExcelReader.dll",
+            "program": "${workspaceFolder}/bin/Debug/net7.0/ExcelReader.dll",
             "args": [],
             "cwd": "${workspaceFolder}",
             // For more information about the 'console' field, see https://aka.ms/VSCode-CS-LaunchJson-Console
@@ -26,7 +26,7 @@
             "request": "launch",
             "preLaunchTask": "build",
             // If you have changed target frameworks, make sure to update the program path.
-            "program": "${workspaceFolder}/bin/Debug/netcoreapp3.1/ExcelReader.dll",
+            "program": "${workspaceFolder}/bin/Debug/net7.0/ExcelReader.dll",
             "args": [
                 "--mode=read",
                 "--excel_file_path=D:\\casdev\\td5\\0g\\t3\\999\\io_cnf_newGTM_FrqIn_FrqOut.xlsm",

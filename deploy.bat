@@ -1,11 +1,4 @@
-echo off
+@echo off
 
-mkdir %~dp0\deploy
-
-pushd %~dp0\deploy
-copy %~dp0\bin\Debug\netcoreapp3.1\DocumentFormat.OpenXml.dll
-copy %~dp0\bin\Debug\netcoreapp3.1\ExcelReader.dll
-copy %~dp0\bin\Debug\netcoreapp3.1\ExcelReader.exe
-copy %~dp0\bin\Debug\netcoreapp3.1\ExcelReader.runtimeconfig.json
-copy %~dp0\bin\Debug\netcoreapp3.1\System.IO.Packaging.dll
-popd
+dotnet.exe publish ExcelReader.csproj -o C:\IVI\Apps\Scripts\General\ExcelReader -c Release -r win-x64 ^
+/p:PublishTrimmed=true /p:TrimMode=Link /p:PublishSingleFile=true /p:IncludeNativeLibrariesForSelfExtract=true
