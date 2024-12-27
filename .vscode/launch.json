@@ -14,7 +14,7 @@
             "args": [],
             "cwd": "${workspaceFolder}",
             // For more information about the 'console' field, see https://aka.ms/VSCode-CS-LaunchJson-Console
-            "console": "internalConsole",
+            "console": "integratedTerminal",
             "stopAtEntry": false
         },
         {
@@ -29,13 +29,13 @@
             "program": "${workspaceFolder}/bin/Debug/net7.0/ExcelReader.dll",
             "args": [
                 "--mode=read",
-                "--excel_file_path=D:\\casdev\\td5\\0g\\t3\\999\\io_cnf_newGTM_FrqIn_FrqOut.xlsm",
+                "--excel_file_path=D:\\IVI_MISC\\Tmp\\ExcelReader\\TC37xA_DS.xlsx",
                 "--parts_to_read=text,comments,formulas",
-                "--output_xml_file_path=D:\\tmp\\ExcelReader\\out.xml"
+                "--output_xml_file_path=D:\\IVI_MISC\\Tmp\\ExcelReader\\out.xml"
             ],
             "cwd": "${workspaceFolder}",
             // For more information about the 'console' field, see https://aka.ms/VSCode-CS-LaunchJson-Console
-            "console": "internalConsole",
+            "console": "integratedTerminal",
             "stopAtEntry": false
         },
         {

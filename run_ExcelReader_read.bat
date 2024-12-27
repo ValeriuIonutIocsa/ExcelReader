@@ -1,3 +1,3 @@
 @echo off
 
-excel_reader D:\casdev\td5\0g\t3\999\io_cnf_newGTM_FrqIn_FrqOut.xlsm D:\tmp\ExcelReader\out.xml
+excel_reader D:\IVI_MISC\Tmp\ExcelReader\TC37xA_DS.xlsx D:\IVI_MISC\Tmp\ExcelReader\out.xml
