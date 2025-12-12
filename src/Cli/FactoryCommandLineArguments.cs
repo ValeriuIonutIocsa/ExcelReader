@@ -25,12 +25,10 @@
                 }
             }
 
-            string? mode;
-            argDictionary.TryGetValue("mode", out mode);
+            argDictionary.TryGetValue("mode", out string? mode);
             if ("read".Equals(mode))
             {
-                string? tmpExcelFilePathString;
-                argDictionary.TryGetValue("excel_file_path", out tmpExcelFilePathString);
+                argDictionary.TryGetValue("excel_file_path", out string? tmpExcelFilePathString);
                 if (tmpExcelFilePathString == null)
                 {
                     Console.Error.WriteLine(
@@ -41,8 +39,7 @@
                 {
                     string excelFilePathString = tmpExcelFilePathString;
 
-                    string? partsToReadString;
-                    argDictionary.TryGetValue("parts_to_read", out partsToReadString);
+                    argDictionary.TryGetValue("parts_to_read", out string? partsToReadString);
                     HashSet<string> partsToReadHashSet;
                     if (partsToReadString != null)
                     {
@@ -54,8 +51,7 @@
                         partsToReadHashSet = new HashSet<string>();
                     }
 
-                    string? tmpOutputXmlFilePathString;
-                    argDictionary.TryGetValue("output_xml_file_path", out tmpOutputXmlFilePathString);
+                    argDictionary.TryGetValue("output_xml_file_path", out string? tmpOutputXmlFilePathString);
                     if (tmpOutputXmlFilePathString == null)
                     {
                         Console.Error.WriteLine(
