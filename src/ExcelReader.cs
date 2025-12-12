@@ -6,14 +6,10 @@ using System.Diagnostics;
 
 namespace ExcelReader
 {
-    public class ExcelReader
+    public class ExcelReader(
+        ReadCommandLineArguments readCommandLineArguments)
     {
-        private ReadCommandLineArguments readCommandLineArguments;
-
-        public ExcelReader(ReadCommandLineArguments readCommandLineArguments)
-        {
-            this.readCommandLineArguments = readCommandLineArguments;
-        }
+        private ReadCommandLineArguments readCommandLineArguments = readCommandLineArguments;
 
         public void Work()
         {
@@ -45,8 +41,7 @@ namespace ExcelReader
                     outputXmlFileInfo.Directory.Create();
                 }
 
-                XmlWriterSettings xmlWriterSettings = new XmlWriterSettings();
-                xmlWriterSettings.Indent = true;
+                XmlWriterSettings xmlWriterSettings = new XmlWriterSettings { Indent = true };
 
                 using (
                     Stream excelFileStream = new FileStream(excelFilePathString,
@@ -193,9 +188,9 @@ namespace ExcelReader
             for (int i = 0; i < worksheet.ChildElements.Count; i++)
             {
                 Object obj = worksheet.ChildElements.GetItem(i);
-                if (obj is SheetData)
+                if (obj is SheetData data)
                 {
-                    sheetData = (SheetData)obj;
+                    sheetData = data;
                 }
             }
             if (sheetData != null)
@@ -226,7 +221,9 @@ namespace ExcelReader
             }
         }
 
-        private static string ComputeCellTextString(Cell cell, WorkbookPart workbookPart)
+        private static string ComputeCellTextString(
+            Cell cell,
+            WorkbookPart workbookPart)
         {
             string cellTextString = string.Empty;
             if (cell.DataType == null)
@@ -302,9 +299,9 @@ namespace ExcelReader
             for (int i = 0; i < worksheet.ChildElements.Count; i++)
             {
                 Object obj = worksheet.ChildElements.GetItem(i);
-                if (obj is SheetData)
+                if (obj is SheetData data)
                 {
-                    sheetData = (SheetData)obj;
+                    sheetData = data;
                 }
             }
             if (sheetData != null)
@@ -327,10 +324,7 @@ namespace ExcelReader
                             {
                                 ExcelReaderCell? excelReaderCell =
                                     GetOrCreateExcelReaderCell(cellName, cellsByNameDictionary);
-                                if (excelReaderCell != null)
-                                {
-                                    excelReaderCell.SetFormula(cellFormulaString);
-                                }
+                                excelReaderCell?.SetFormula(cellFormulaString);
                             }
                         }
                     }
@@ -365,10 +359,7 @@ namespace ExcelReader
                                 {
                                     ExcelReaderCell? excelReaderCell =
                                         GetOrCreateExcelReaderCell(cellName, cellsByNameDictionary);
-                                    if (excelReaderCell != null)
-                                    {
-                                        excelReaderCell.SetComment(cellCommentString);
-                                    }
+                                    excelReaderCell?.SetComment(cellCommentString);
                                 }
                             }
                         }

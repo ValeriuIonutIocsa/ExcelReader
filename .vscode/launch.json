@@ -2,39 +2,31 @@
     "version": "0.2.0",
     "configurations": [
         {
-            // Use IntelliSense to find out which attributes exist for C# debugging
-            // Use hover for the description of the existing attributes
-            // For further information visit https://github.com/OmniSharp/omnisharp-vscode/blob/master/debugger-launchjson.md
             "name": ".NET Core Launch (console) NO ARGS",
+            "targetArchitecture": "x86_64",
             "type": "coreclr",
             "request": "launch",
             "preLaunchTask": "build",
-            // If you have changed target frameworks, make sure to update the program path.
             "program": "${workspaceFolder}/bin/Debug/net7.0/ExcelReader.dll",
             "args": [],
             "cwd": "${workspaceFolder}",
-            // For more information about the 'console' field, see https://aka.ms/VSCode-CS-LaunchJson-Console
             "console": "integratedTerminal",
             "stopAtEntry": false
         },
         {
-            // Use IntelliSense to find out which attributes exist for C# debugging
-            // Use hover for the description of the existing attributes
-            // For further information visit https://github.com/OmniSharp/omnisharp-vscode/blob/master/debugger-launchjson.md
             "name": ".NET Core Launch (console) 1",
+            "targetArchitecture": "x86_64",
             "type": "coreclr",
             "request": "launch",
             "preLaunchTask": "build",
-            // If you have changed target frameworks, make sure to update the program path.
             "program": "${workspaceFolder}/bin/Debug/net7.0/ExcelReader.dll",
             "args": [
                 "--mode=read",
-                "--excel_file_path=D:\\IVI_MISC\\Tmp\\ExcelReader\\TC37xA_DS.xlsx",
+                "--excel_file_path=D:\\IVI\\Tmp\\ExcelReader\\TC37xA_DS.xlsx",
                 "--parts_to_read=text,comments,formulas",
-                "--output_xml_file_path=D:\\IVI_MISC\\Tmp\\ExcelReader\\out.xml"
+                "--output_xml_file_path=D:\\IVI\\Tmp\\ExcelReader\\out.xml"
             ],
             "cwd": "${workspaceFolder}",
-            // For more information about the 'console' field, see https://aka.ms/VSCode-CS-LaunchJson-Console
             "console": "integratedTerminal",
             "stopAtEntry": false
         },

@@ -1,21 +1,13 @@
 ﻿namespace ExcelReader.Cli
 {
-    public class ReadCommandLineArguments
+    public class ReadCommandLineArguments(
+        string excelFilePathString,
+        HashSet<string> partsToReadHashSet,
+        string outputXmlFilePathString)
     {
-        private string excelFilePathString;
-        private HashSet<string> partsToReadHashSet;
-        private string outputXmlFilePathString;
-
-        public ReadCommandLineArguments(
-            string excelFilePathString,
-            HashSet<string> partsToReadHashSet,
-            string outputXmlFilePathString
-        )
-        {
-            this.excelFilePathString = excelFilePathString;
-            this.partsToReadHashSet = partsToReadHashSet;
-            this.outputXmlFilePathString = outputXmlFilePathString;
-        }
+        private string excelFilePathString = excelFilePathString;
+        private HashSet<string> partsToReadHashSet = partsToReadHashSet;
+        private string outputXmlFilePathString = outputXmlFilePathString;
 
         public string GetExcelFilePathString()
         {

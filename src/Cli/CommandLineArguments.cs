@@ -1,15 +1,11 @@
 ﻿namespace ExcelReader.Cli
 {
-    public class CommandLineArguments
+    public class CommandLineArguments(
+        string mode,
+        ReadCommandLineArguments readCommandLineArguments)
     {
-        private string mode;
-        private ReadCommandLineArguments readCommandLineArguments;
-
-        public CommandLineArguments(string mode, ReadCommandLineArguments readCommandLineArguments)
-        {
-            this.mode = mode;
-            this.readCommandLineArguments = readCommandLineArguments;
-        }
+        private string mode = mode;
+        private ReadCommandLineArguments readCommandLineArguments = readCommandLineArguments;
 
         public string GetMode()
         {

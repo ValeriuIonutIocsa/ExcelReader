@@ -4,7 +4,8 @@
     {
         private FactoryCommandLineArguments() { }
 
-        public static CommandLineArguments? NewInstance(string[] args)
+        public static CommandLineArguments? NewInstance(
+            string[] args)
         {
             CommandLineArguments? commandLineArguments = null;
 
